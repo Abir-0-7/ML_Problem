@@ -17,4 +17,4 @@ def bootstrap_mean(x: list, n_bootstrap: int = 1000, ci: float = 0.95, seed: int
         "lower": float(l),
         "upper": float(u),
     }
-    pass
+    # pass
